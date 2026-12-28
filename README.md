@@ -8,7 +8,7 @@ A keep-alive script to try and keep GitHub Codespaces running. (Just a concept f
 
 You can either:
 - Use an external Linux server (recommended).
-- Run it inside the Codespace itself (chaotic, probably defeats the whole purpose).
+- Run it inside the Codespace itself (chaotic, but works).
 
 ### 2. Install GitHub CLI
 
